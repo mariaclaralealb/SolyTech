@@ -11,10 +11,10 @@ import { PRODUCTS } from "../../constants/products";
 export default function HomeScreen() {
   return (
     <ParallaxScrollView
-      headerBackgroundColor={{ light: '#A1CEDC', dark: '#1D3D47' }}
+      headerBackgroundColor={{ light: '#8f88b3ff', dark: '#1D3D47' }}
       headerImage={
         <Image
-          source={require('@/assets/images/partial-react-logo.png')}
+          source={require('@/assets/logo.png')}
           style={styles.reactLogo}
         />
       }
